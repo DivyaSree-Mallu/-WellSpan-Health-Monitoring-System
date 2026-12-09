@@ -1,34 +1,36 @@
 
 
-<div align="center">
+
+
+<h1 align="center">🩺 WellSpan</h1>
 
 
 
-\# 🩺 WellSpan
+<h3 align="center">Intelligent Multi-Sensor Health Monitoring and Patient Safety Alert System</h3>
 
 
 
-\### Intelligent Multi-Sensor Health Monitoring and Patient Safety Alert System
+<p align="center">
+
+&#x20; <img src="https://img.shields.io/badge/Python-3.11%2B-blue?logo=python" alt="Python">
+
+&#x20; <img src="https://img.shields.io/badge/Machine-Learning-orange" alt="Machine Learning">
+
+&#x20; <img src="https://img.shields.io/badge/Database-SQLite-blue?logo=sqlite" alt="SQLite">
+
+&#x20; <img src="https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript" alt="JavaScript">
+
+&#x20; <img src="https://img.shields.io/badge/Status-Research\_Prototype-green" alt="Status">
+
+</p>
 
 
 
-!\[Python](https://img.shields.io/badge/Python-3.11%2B-blue?logo=python)
+<p align="center">
 
-!\[Machine Learning](https://img.shields.io/badge/Machine-Learning-orange)
+&#x20; <strong>An intelligent assistive healthcare research platform powered by Machine Learning.</strong>
 
-!\[SQLite](https://img.shields.io/badge/Database-SQLite-blue?logo=sqlite)
-
-!\[JavaScript](https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript)
-
-!\[Status](https://img.shields.io/badge/Status-Research\_Prototype-green)
-
-
-
-\*\*An intelligent assistive healthcare research platform powered by Machine Learning.\*\*
-
-
-
-</div>
+</p>
 
 
 
@@ -546,8 +548,6 @@ WellSpan is an academic research prototype intended for educational and demonstr
 
 
 
-<div align="center">
-
 
 
 \### WellSpan
@@ -566,7 +566,7 @@ Developed for Academic Research and Innovation.
 
 
 
-</div>
+
 
 
 

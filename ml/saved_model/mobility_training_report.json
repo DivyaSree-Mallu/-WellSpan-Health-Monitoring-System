@@ -1,0 +1,91 @@
+{
+  "model": "RandomForestClassifier",
+  "task": "MPU6050 movement/activity class demonstration",
+  "features": [
+    "accel_mean_g",
+    "accel_std_g",
+    "accel_peak_g",
+    "gyro_mean_dps",
+    "gyro_std_dps",
+    "tilt_deg",
+    "jerk_rms"
+  ],
+  "classes": [
+    "stationary",
+    "walking",
+    "wheelchair_movement",
+    "sudden_motion"
+  ],
+  "dataset": "datasets/mpu6050_mobility_synthetic.csv",
+  "data_origin": "SYNTHETIC_DEMO_ONLY",
+  "samples": 7200,
+  "train_samples": 5400,
+  "test_samples": 1800,
+  "accuracy": 0.9844444444444445,
+  "classification_report": {
+    "stationary": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 450.0
+    },
+    "sudden_motion": {
+      "precision": 0.990990990990991,
+      "recall": 0.9777777777777777,
+      "f1-score": 0.9843400447427293,
+      "support": 450.0
+    },
+    "walking": {
+      "precision": 0.9606986899563319,
+      "recall": 0.9777777777777777,
+      "f1-score": 0.9691629955947136,
+      "support": 450.0
+    },
+    "wheelchair_movement": {
+      "precision": 0.9866071428571429,
+      "recall": 0.9822222222222222,
+      "f1-score": 0.9844097995545658,
+      "support": 450.0
+    },
+    "accuracy": 0.9844444444444445,
+    "macro avg": {
+      "precision": 0.9845742059511164,
+      "recall": 0.9844444444444445,
+      "f1-score": 0.9844782099730023,
+      "support": 1800.0
+    },
+    "weighted avg": {
+      "precision": 0.9845742059511164,
+      "recall": 0.9844444444444445,
+      "f1-score": 0.9844782099730022,
+      "support": 1800.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      450,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      440,
+      6,
+      4
+    ],
+    [
+      0,
+      8,
+      442,
+      0
+    ],
+    [
+      0,
+      10,
+      0,
+      440
+    ]
+  ],
+  "warning": "Metrics measure performance on synthetic data only; they do not establish real-world mobility or fall-detection performance."
+}

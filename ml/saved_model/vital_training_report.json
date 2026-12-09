@@ -1,0 +1,18 @@
+{
+  "model": "IsolationForest",
+  "task": "multivariate vital-sign anomaly detection",
+  "features": [
+    "heartRate_BPM",
+    "spo2_percent",
+    "temperature_C"
+  ],
+  "training_samples": 8000,
+  "training_data": "synthetic normal-range demonstration data",
+  "contamination_parameter": 0.04,
+  "normal_generation_ranges": {
+    "heartRate_BPM": "normal mean 78, SD 9, clipped 52-110",
+    "spo2_percent": "normal mean 97.8, SD 0.8, clipped 95-100",
+    "temperature_C": "normal mean 36.8, SD 0.25, clipped 36.0-37.5"
+  },
+  "warning": "Not trained on real patient data. Anomaly means statistically unusual to this synthetic training distribution, not a diagnosis."
+}

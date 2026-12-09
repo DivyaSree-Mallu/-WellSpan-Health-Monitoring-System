@@ -1,0 +1,20 @@
+test_workflow (test_core.Core.test_workflow) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.871s
+
+OK
+Vital: {'prediction': 'Within training pattern', 'score': 0.18786, 'model': 'Isolation Forest'}
+Mobility: {'prediction': 'stationary', 'model_confidence': 1.0}
+127.0.0.1 - - [08/Dec/2026 17:10:38] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 17:10:38] "GET /api/patients HTTP/1.1" 200 -
+127.0.0.1 - - [08/Dec/2026 17:10:39] "POST /api/analyze/vitals HTTP/1.1" 200 -
+HTTP prediction: {'prediction': 'Within training pattern', 'score': 0.18786, 'model': 'Isolation Forest'}
+HTTP smoke test passed
+Reference-style revision: core workflow unittest passed again; JavaScript syntax check passed. Chromium navigation blocked by administrator policy, so visual/browser interaction tests remain unverified. Performance charts use original synthetic training report; clinical decision curves unavailable.
+
+Result card revision: core unittest and node --check passed. Browser visual test not performed.
+
+Plain-language revision: core unittest passed; JavaScript syntax passed. Browser visual testing not performed.
+
+Health status update: JavaScript syntax and five rule cases passed; browser and clinical validation not performed.

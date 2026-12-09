@@ -204,6 +204,70 @@ The original synthetic-data evaluation reported a mobility classification accura
 
 
 
+
+
+\## 📸 Application Screenshots
+
+
+
+\### 1. Main Dashboard
+
+!\[Dashboard](screenshots/dashboard.png)
+
+
+
+\### 2. Vital Signs Prediction
+
+!\[Vital Signs](screenshots/vital-signs.png)
+
+
+
+\### 3. Mobility Prediction
+
+!\[Mobility](screenshots/mobility.png)
+
+
+
+\### 4. Model Performance
+
+!\[Model Performance](screenshots/model-performance.png)
+
+
+
+\### 5. Decision Analysis
+
+!\[Decision Analysis](screenshots/decision-analysis.png)
+
+
+
+\### 6. Patient Management
+
+!\[Patient Management](screenshots/patient-management.png)
+
+
+
+\### 7. ECG Waveform Visualization
+
+!\[ECG Waveform](screenshots/ecg-waveform.png)
+
+
+
+\### 8. Platform Monitoring
+
+!\[Platform Monitoring](screenshots/platform-monitoring.png)
+
+
+
+\### 9. Patient History
+
+!\[Patient History](screenshots/patient-history.png)
+
+
+
+\---
+
+
+
 \## 📊 Model Performance
 
 

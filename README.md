@@ -206,65 +206,65 @@ The original synthetic-data evaluation reported a mobility classification accura
 
 
 
-\## 📸 Application Screenshots
+<h2>📸 Application Screenshots</h2>
 
 
 
-\### 1. Main Dashboard
+<h3>1. Main Dashboard</h3>
 
-!\[Dashboard](screenshots/dashboard.png)
-
-
-
-\### 2. Vital Signs Prediction
-
-!\[Vital Signs](screenshots/vital-signs.png)
+<img src="screenshots/dashboard.png" width="100%">
 
 
 
-\### 3. Mobility Prediction
+<h3>2. Vital Signs Prediction</h3>
 
-!\[Mobility](screenshots/mobility.png)
-
-
-
-\### 4. Model Performance
-
-!\[Model Performance](screenshots/model-performance.png)
+<img src="screenshots/vital-signs.png" width="100%">
 
 
 
-\### 5. Decision Analysis
+<h3>3. Mobility Prediction</h3>
 
-!\[Decision Analysis](screenshots/decision-analysis.png)
-
-
-
-\### 6. Patient Management
-
-!\[Patient Management](screenshots/patient-management.png)
+<img src="screenshots/mobility.png" width="100%">
 
 
 
-\### 7. ECG Waveform Visualization
+<h3>4. Model Performance</h3>
 
-!\[ECG Waveform](screenshots/ecg-waveform.png)
-
-
-
-\### 8. Platform Monitoring
-
-!\[Platform Monitoring](screenshots/platform-monitoring.png)
+<img src="screenshots/model-performance.png" width="100%">
 
 
 
-\### 9. Patient History
+<h3>5. Decision Analysis</h3>
 
-!\[Patient History](screenshots/patient-history.png)
+<img src="screenshots/decision-analysis.png" width="100%">
 
 
 
-\---
+<h3>6. Patient Management</h3>
+
+<img src="screenshots/patient-management.png" width="100%">
+
+
+
+<h3>7. ECG Waveform Visualization</h3>
+
+<img src="screenshots/ecg-waveform.png" width="100%">
+
+
+
+<h3>8. Platform Monitoring</h3>
+
+<img src="screenshots/platform-monitoring.png" width="100%">
+
+
+
+<h3>9. Patient History</h3>
+
+<img src="screenshots/patient-history.png" width="100%">
+
+
+
+<hr>
 
 
 

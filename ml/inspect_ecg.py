@@ -10,6 +10,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 DATASET_DIR = BASE_DIR / "mit-bih-arrhythmia-database-1.0.0"
 
 
+if not DATASET_DIR.exists():
+    DATASET_DIR = BASE_DIR / "datasets/ecg_samples"
+
+
 def get_record_names():
     """Return MIT-BIH recording names that have header files."""
     if not DATASET_DIR.exists():

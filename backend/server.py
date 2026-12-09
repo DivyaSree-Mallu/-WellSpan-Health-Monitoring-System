@@ -5,12 +5,18 @@ from datetime import datetime,timezone
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from urllib.parse import urlparse,parse_qs
 import numpy as np,pandas as pd,joblib
+from backend.demo_session import PUBLIC_DEMO, get_session, session_cookie
+from contextvars import ContextVar
+from threading import RLock
+DEMO_LOCK = RLock()
+SESSION_DB = ContextVar("SESSION_DB", default=None)
 ROOT=Path(__file__).resolve().parents[1]; DB=ROOT/'wellspan.db'; MODELS=ROOT/'ml/saved_model'
 FEATURES=['accel_mean_g','accel_std_g','accel_peak_g','gyro_mean_dps','gyro_std_dps','tilt_deg','jerk_rms']
 def stamp(): return datetime.now(timezone.utc).isoformat(timespec='seconds')
 @contextmanager
 def connect():
- c=sqlite3.connect(DB); c.row_factory=sqlite3.Row; c.execute('PRAGMA foreign_keys=ON')
+ c=sqlite3.connect(SESSION_DB.get() or DB); c.row_factory=sqlite3.Row; c.execute('PRAGMA foreign_keys=ON')
+ if PUBLIC_DEMO: c.execute('PRAGMA max_page_count=1024')
  try:
   with c: yield c
  finally: c.close()
@@ -75,6 +81,40 @@ def route(method,path,d):
   rec=str(d.get('record','100')); result=inspect_record(rec,duration_seconds=10); return {'record':rec,'signal':result['signal'].tolist(),'frequency':float(result['sampling_frequency']),'prediction':'Classifier unavailable unless trained; waveform only'}
  raise ValueError('Unknown endpoint')
 class Handler(BaseHTTPRequestHandler):
+ def dispatch(self, method):
+  if PUBLIC_DEMO:
+   with DEMO_LOCK:
+    self.dispatch_request(method)
+  else:
+   self.dispatch_request(method)
+
+ def dispatch_request(self, method):
+  context = None
+  self.demo_token = None
+  try:
+   if PUBLIC_DEMO:
+    token, database = get_session(
+     self.headers.get('Cookie')
+    )
+    self.demo_token = token
+    context = SESSION_DB.set(database)
+    init()
+   self.handle_request(method)
+  except ValueError as e:
+   self.send_error(503, str(e))
+  finally:
+   if context is not None:
+    SESSION_DB.reset(context)
+
+ def end_headers(self):
+  if PUBLIC_DEMO:
+   if getattr(self, 'demo_token', None):
+    self.send_header(
+     'Set-Cookie',
+     session_cookie(self.demo_token)
+    )
+   self.send_header('Cache-Control', 'no-store')
+  super().end_headers()
  def handle_request(self,method):
   u=urlparse(self.path)
   try:
@@ -83,16 +123,22 @@ class Handler(BaseHTTPRequestHandler):
    if u.path=='/' and method=='GET':
     b=(ROOT/'frontend/index.html').read_bytes(); self.send_response(200); self.send_header('Content-Type','text/html; charset=utf-8'); self.end_headers(); self.wfile.write(b); return
    if method=='POST':
-    if self.headers.get('Origin') not in (None,'http://'+self.headers.get('Host','')): raise ValueError('Cross-origin request rejected')
+    if self.headers.get('Origin') not in (None,'http://'+self.headers.get('Host',''),'https://'+self.headers.get('Host','')): raise ValueError('Cross-origin request rejected')
     n=int(self.headers.get('Content-Length','0')); 
-    if n>3000000: raise ValueError('Request too large')
+    if n<1 or n>1000000: raise ValueError('Request too large')
     d=json.loads(self.rfile.read(n))
    else: d={k:v[0] for k,v in parse_qs(u.query).items()}
    result=route(method,u.path,d); status=200
   except (ValueError,KeyError,TypeError,sqlite3.IntegrityError) as e: result={'error':str(e)}; status=400
-  except Exception as e: result={'error':str(e)}; status=503
+  except Exception as e: result={'error':'Service temporarily unavailable' if PUBLIC_DEMO else str(e)}; status=503
   b=json.dumps(result,allow_nan=False).encode(); self.send_response(status); self.send_header('Content-Type','application/json'); self.end_headers(); self.wfile.write(b)
- def do_GET(self): self.handle_request('GET')
- def do_POST(self): self.handle_request('POST')
-if __name__=='__main__':
- init(); print('WellSpan: http://127.0.0.1:8000'); ThreadingHTTPServer(('127.0.0.1',8000),Handler).serve_forever()
+ def do_GET(self): self.dispatch("GET")
+ def do_POST(self): self.dispatch("POST")
+
+if __name__ == "__main__":
+ if not PUBLIC_DEMO:
+  init()
+ host = os.environ.get("HOST", "127.0.0.1")
+ port = int(os.environ.get("PORT", "8000"))
+ print(f"WellSpan running on {host}:{port}")
+ ThreadingHTTPServer((host, port), Handler).serve_forever()

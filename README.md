@@ -20,7 +20,7 @@
 
 &#x20; <img src="https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript" alt="JavaScript">
 
-&#x20; <img src="https://img.shields.io/badge/Status-Research\_Prototype-green" alt="Status">
+&#x20; <img src="https://img.shields.io/badge/Status-Research_Prototype-green" alt="Status">
 
 </p>
 
@@ -34,11 +34,11 @@
 
 
 
-\---
+---
 
 
 
-\## 📌 Project Overview
+## 📌 Project Overview
 
 
 
@@ -54,27 +54,27 @@ This project is developed as an academic research prototype using fictional pati
 
 
 
-\## 🎯 Project Objectives
+## 🎯 Project Objectives
 
 
 
-\- Monitor patient vital signs.
+- Monitor patient vital signs.
 
-\- Detect abnormal health patterns using Machine Learning.
+- Detect abnormal health patterns using Machine Learning.
 
-\- Classify mobility and activity patterns.
+- Classify mobility and activity patterns.
 
-\- Identify potential patient safety concerns.
+- Identify potential patient safety concerns.
 
-\- Visualize ECG waveforms.
+- Visualize ECG waveforms.
 
-\- Maintain patient-specific monitoring history.
+- Maintain patient-specific monitoring history.
 
-\- Provide understandable health status guidance.
+- Provide understandable health status guidance.
 
 
 
-\## ✨ Key Features
+## ✨ Key Features
 
 
 
@@ -100,7 +100,7 @@ This project is developed as an academic research prototype using fictional pati
 
 
 
-\## 🛠️ Technology Stack
+## 🛠️ Technology Stack
 
 
 
@@ -130,7 +130,7 @@ This project is developed as an academic research prototype using fictional pati
 
 
 
-\## 🏗️ System Architecture
+## 🏗️ System Architecture
 
 
 
@@ -138,21 +138,21 @@ This project is developed as an academic research prototype using fictional pati
 
 flowchart TD
 
-&#x20;   A\[Simulated Sensor Inputs] --> B\[WellSpan Dashboard]
+&#x20;   A[Simulated Sensor Inputs] --> B[WellSpan Dashboard]
 
-&#x20;   B --> C\[Python HTTP API]
+&#x20;   B --> C[Python HTTP API]
 
-&#x20;   C --> D\[Data Processing]
+&#x20;   C --> D[Data Processing]
 
-&#x20;   D --> E\[Isolation Forest]
+&#x20;   D --> E[Isolation Forest]
 
-&#x20;   D --> F\[Random Forest]
+&#x20;   D --> F[Random Forest]
 
-&#x20;   D --> G\[Safety Rules]
+&#x20;   D --> G[Safety Rules]
 
-&#x20;   D --> H\[ECG Waveform Processing]
+&#x20;   D --> H[ECG Waveform Processing]
 
-&#x20;   E --> I\[Analysis Results]
+&#x20;   E --> I[Analysis Results]
 
 &#x20;   F --> I
 
@@ -160,19 +160,19 @@ flowchart TD
 
 &#x20;   H --> I
 
-&#x20;   I --> J\[SQLite Database]
+&#x20;   I --> J[SQLite Database]
 
-&#x20;   I --> K\[Patient Monitoring Dashboard]
+&#x20;   I --> K[Patient Monitoring Dashboard]
 
 ```
 
 
 
-\## 🤖 Machine Learning Models
+## 🤖 Machine Learning Models
 
 
 
-\### 1. Isolation Forest
+### 1. Isolation Forest
 
 
 
@@ -184,15 +184,15 @@ Input parameters:
 
 
 
-\- Heart Rate
+- Heart Rate
 
-\- Blood Oxygen Saturation (SpO2)
+- Blood Oxygen Saturation (SpO2)
 
-\- Body Temperature
+- Body Temperature
 
 
 
-\### 2. Random Forest Classifier
+### 2. Random Forest Classifier
 
 
 
@@ -200,7 +200,7 @@ Used to classify patient mobility patterns based on accelerometer and gyroscope 
 
 
 
-The original synthetic-data evaluation reported a mobility classification accuracy of \*\*98.44%\*\*. This is not a measure of clinical accuracy.
+The original synthetic-data evaluation reported a mobility classification accuracy of **98.44%**. This is not a measure of clinical accuracy.
 
 
 
@@ -268,59 +268,59 @@ The original synthetic-data evaluation reported a mobility classification accura
 
 
 
-\## 📊 Model Performance
+## 📊 Model Performance
 
 
 
-\### Confusion Matrix
+### Confusion Matrix
 
 
 
-!\[Confusion Matrix](frontend/charts/matrix.png)
+![Confusion Matrix](frontend/charts/matrix.png)
 
 
 
-\### ROC Curve
+### ROC Curve
 
 
 
-!\[ROC Curve](frontend/charts/roc.png)
+![ROC Curve](frontend/charts/roc.png)
 
 
 
-\### Precision-Recall Curve
+### Precision-Recall Curve
 
 
 
-!\[Precision Recall](frontend/charts/pr.png)
+![Precision Recall](frontend/charts/pr.png)
 
 
 
-\### Feature Importance
+### Feature Importance
 
 
 
-!\[Feature Importance](frontend/charts/importance.png)
+![Feature Importance](frontend/charts/importance.png)
 
 
 
-\### Decision Interpretation
+### Decision Interpretation
 
 
 
-!\[Decision Interpretation](frontend/charts/decision.png)
+![Decision Interpretation](frontend/charts/decision.png)
 
 
 
-\### Vital Signs Analysis
+### Vital Signs Analysis
 
 
 
-!\[Vital Signs Analysis](frontend/charts/vital.png)
+![Vital Signs Analysis](frontend/charts/vital.png)
 
 
 
-\## 📂 Project Structure
+## 📂 Project Structure
 
 
 
@@ -344,17 +344,17 @@ WellSpan/
 
 ├── ml/
 
-│   ├── saved\_model/
+│   ├── saved_model/
 
-│   ├── train\_models.py
+│   ├── train_models.py
 
-│   ├── train\_vitals\_model.py
+│   ├── train_vitals_model.py
 
-│   ├── train\_mobility\_model.py
+│   ├── train_mobility_model.py
 
-│   ├── build\_charts.py
+│   ├── build_charts.py
 
-│   └── inspect\_ecg.py
+│   └── inspect_ecg.py
 
 ├── legacy/
 
@@ -370,7 +370,7 @@ WellSpan/
 
 ├── run.bat
 
-├── TEST\_REPORT.txt
+├── TEST_REPORT.txt
 
 └── README.md
 
@@ -378,23 +378,23 @@ WellSpan/
 
 
 
-\## 🚀 Installation and Setup
+## 🚀 Installation and Setup
 
 
 
-\### Prerequisites
+### Prerequisites
 
 
 
-\- Python 3.11 - 3.13
+- Python 3.11 - 3.13
 
-\- Git
+- Git
 
-\- Web Browser
+- Web Browser
 
 
 
-\### Step 1: Clone the Repository
+### Step 1: Clone the Repository
 
 
 
@@ -408,7 +408,7 @@ cd -WellSpan-Health-Monitoring-System
 
 
 
-\### Step 2: Create a Virtual Environment
+### Step 2: Create a Virtual Environment
 
 
 
@@ -420,7 +420,7 @@ python -m venv venv
 
 
 
-\### Step 3: Activate the Environment (Windows)
+### Step 3: Activate the Environment (Windows)
 
 
 
@@ -432,7 +432,7 @@ venv\\Scripts\\activate
 
 
 
-\### Step 4: Install Dependencies
+### Step 4: Install Dependencies
 
 
 
@@ -444,7 +444,7 @@ python -m pip install -r requirements.txt
 
 
 
-\### Step 5: Run the Application
+### Step 5: Run the Application
 
 
 
@@ -456,7 +456,7 @@ python -m backend.server
 
 
 
-\### Step 6: Open the Dashboard
+### Step 6: Open the Dashboard
 
 
 
@@ -472,7 +472,7 @@ Alternatively, Windows users can execute `setup.bat` followed by `run.bat`.
 
 
 
-\## 🫀 ECG Dataset
+## 🫀 ECG Dataset
 
 
 
@@ -504,7 +504,7 @@ The ECG module supports waveform visualization. A trained ECG classifier is not 
 
 
 
-\## 🔗 API Endpoints
+## 🔗 API Endpoints
 
 
 
@@ -516,7 +516,7 @@ The ECG module supports waveform visualization. A trained ECG classifier is not 
 
 | POST | /api/patients | Create patient |
 
-| GET | /api/history?patient\_id=ID | Patient history |
+| GET | /api/history?patient_id=ID | Patient history |
 
 | POST | /api/analyze/vitals | Analyze vital signs |
 
@@ -532,7 +532,7 @@ The ECG module supports waveform visualization. A trained ECG classifier is not 
 
 
 
-\## 🧪 Testing
+## 🧪 Testing
 
 
 
@@ -548,11 +548,11 @@ python -m unittest discover -s tests -v
 
 
 
-Refer to `TEST\_REPORT.txt` for previously recorded test results and limitations.
+Refer to `TEST_REPORT.txt` for previously recorded test results and limitations.
 
 
 
-\## 👥 Project Team
+## 👥 Project Team
 
 
 
@@ -564,27 +564,27 @@ Team member details and individual GitHub profiles will be added after contribut
 
 
 
-\## 🔮 Future Enhancements
+## 🔮 Future Enhancements
 
 
 
-\- Real-time IoT sensor integration.
+- Real-time IoT sensor integration.
 
-\- Secure authentication and role-based access.
+- Secure authentication and role-based access.
 
-\- Remote patient monitoring.
+- Remote patient monitoring.
 
-\- Mobile application integration.
+- Mobile application integration.
 
-\- ECG classification model development.
+- ECG classification model development.
 
-\- Secure cloud deployment.
+- Secure cloud deployment.
 
-\- Clinical evaluation and validation.
+- Clinical evaluation and validation.
 
 
 
-\## ⚠️ Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -592,33 +592,33 @@ WellSpan is an academic research prototype intended for educational and demonstr
 
 
 
-\- Use fictional patient information only.
+- Use fictional patient information only.
 
-\- No connected medical hardware is currently supported.
+- No connected medical hardware is currently supported.
 
-\- The application is not clinically validated.
+- The application is not clinically validated.
 
-\- Predictions are not medical diagnoses.
+- Predictions are not medical diagnoses.
 
-\- Synthetic-data accuracy does not represent clinical performance.
+- Synthetic-data accuracy does not represent clinical performance.
 
-\- The login-free application is intended for localhost use only.
+- The login-free application is intended for localhost use only.
 
-\- Do not expose the current application publicly.
-
-
-
-\---
+- Do not expose the current application publicly.
 
 
 
+---
 
 
-\### WellSpan
 
 
 
-\*\*Intelligent Monitoring | Patient Safety | Assistive Healthcare\*\*
+### WellSpan
+
+
+
+**Intelligent Monitoring | Patient Safety | Assistive Healthcare**
 
 
 

@@ -1,0 +1,25 @@
+{
+  "mobility": {
+    "train": 5040,
+    "validation": 1080,
+    "test": 1080
+  },
+  "vitals": {
+    "train": 5600,
+    "validation": 1200,
+    "test": 1200,
+    "note": "independent synthetic generation; validation/test include injected anomalies"
+  },
+  "ecg": {
+    "status": "provisional record-level partition, insufficient for credible evaluation",
+    "train": [
+      "100"
+    ],
+    "validation": [
+      "101"
+    ],
+    "test": [
+      "102"
+    ]
+  }
+}

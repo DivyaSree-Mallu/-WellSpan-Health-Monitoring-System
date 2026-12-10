@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import roc_curve, precision_recall_curve, auc, confusion_matrix, accuracy_score
 R=Path(__file__).resolve().parents[1]; M=R/'ml/saved_model'; O=R/'frontend/charts'; O.mkdir(exist_ok=True)
-b=joblib.load(M/'mobility_activity_classifier.joblib'); m=b['model']; d=pd.read_csv(R/'datasets/mpu6050_mobility_synthetic.csv'); _,x,_,y=train_test_split(d[b['features']],d.activity,test_size=.25,random_state=42,stratify=d.activity); p=m.predict_proba(x); pred=m.predict(x); print('accuracy',accuracy_score(y,pred)); assert abs(accuracy_score(y,pred)-.9844444444444445)<1e-8
+b=joblib.load(M/'mobility_activity_classifier.joblib'); m=b['model']; d=pd.read_csv(R/'datasets/mobility/test.csv'); x=d[b['features']]; y=d.activity; p=m.predict_proba(x); pred=m.predict(x); print('accuracy',accuracy_score(y,pred))
 plt.rcParams.update({'font.size':11,'axes.spines.top':False,'axes.spines.right':False,'axes.grid':True,'grid.alpha':.18,'figure.facecolor':'white'})
 def save(name): plt.tight_layout(); plt.savefig(O/(name+'.png'),dpi=145,bbox_inches='tight'); plt.close()
 for kind in ['roc','pr']:

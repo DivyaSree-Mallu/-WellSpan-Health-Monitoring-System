@@ -36,3 +36,9 @@ mit-bih-arrhythmia-database-1.0.0/
 
 # Testing cache
 .pytest_cache/
+backup_*/
+*.backup*
+*.assess*-backup
+*.db
+WellSpan_Real_Datasets/
+WellSpan_*_Research_*/

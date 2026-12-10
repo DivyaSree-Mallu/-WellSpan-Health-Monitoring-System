@@ -1,0 +1,768 @@
+{
+  "method": "Hierarchical histogram gradient boosting; balanced training weights; fixed 0.65 rejection threshold (not calibrated)",
+  "development_groups": [
+    "100",
+    "101",
+    "103",
+    "105",
+    "106",
+    "108",
+    "111",
+    "112",
+    "113",
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "121",
+    "122",
+    "123",
+    "124",
+    "200",
+    "201_202",
+    "203",
+    "205",
+    "207",
+    "209",
+    "212",
+    "213",
+    "214",
+    "219",
+    "220",
+    "222",
+    "228",
+    "230",
+    "232",
+    "233",
+    "234"
+  ],
+  "test_groups": [
+    "109",
+    "208",
+    "210",
+    "215",
+    "221",
+    "223",
+    "231"
+  ],
+  "development_rows": 82414,
+  "matched_test_rows": 18060,
+  "peak_detection": {
+    "reference": 18103,
+    "detected": 19110,
+    "matched": 18091,
+    "recall": 0.999337126443131,
+    "precision": 0.9466771323914182
+  },
+  "classification_report": {
+    "N": {
+      "precision": 0.9706489929419866,
+      "recall": 0.7366255144032922,
+      "f1-score": 0.8375979500129981,
+      "support": 15309.0
+    },
+    "S": {
+      "precision": 0.12979351032448377,
+      "recall": 0.43564356435643564,
+      "f1-score": 0.2,
+      "support": 101.0
+    },
+    "V": {
+      "precision": 0.43043762246897455,
+      "recall": 0.8771073646850044,
+      "f1-score": 0.5774791879655323,
+      "support": 2254.0
+    },
+    "F": {
+      "precision": 1.0,
+      "recall": 0.012626262626262626,
+      "f1-score": 0.02493765586034913,
+      "support": 396.0
+    },
+    "uncertain": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "accuracy": 0.7366002214839424,
+    "macro avg": {
+      "precision": 0.506176025147089,
+      "recall": 0.41240054121419895,
+      "f1-score": 0.3280029587677759,
+      "support": 18060.0
+    },
+    "weighted avg": {
+      "precision": 0.8991683819787771,
+      "recall": 0.7366002214839424,
+      "f1-score": 0.7837486388784051,
+      "support": 18060.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      11277,
+      268,
+      2452,
+      0,
+      1312
+    ],
+    [
+      26,
+      44,
+      6,
+      0,
+      25
+    ],
+    [
+      125,
+      26,
+      1977,
+      0,
+      126
+    ],
+    [
+      190,
+      1,
+      158,
+      5,
+      42
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "macro_f1": 0.4100036984597199,
+  "coverage": 0.9166666666666666,
+  "end_to_end_class_recall": {
+    "N": 0.7351368970013038,
+    "S": 0.43564356435643564,
+    "V": 0.8747787610619469,
+    "F": 0.0125
+  },
+  "records": [
+    {
+      "record": "100",
+      "group": "100",
+      "detected": 2280,
+      "reference": 2273,
+      "matched": 2273,
+      "classifiable": 2268,
+      "reference_classes": {
+        "N": 2239,
+        "S": 33,
+        "V": 1,
+        "F": 0
+      }
+    },
+    {
+      "record": "101",
+      "group": "101",
+      "detected": 2180,
+      "reference": 1865,
+      "matched": 1865,
+      "classifiable": 1859,
+      "reference_classes": {
+        "N": 1860,
+        "S": 3,
+        "V": 0,
+        "F": 0
+      }
+    },
+    {
+      "record": "103",
+      "group": "103",
+      "detected": 2641,
+      "reference": 2084,
+      "matched": 2084,
+      "classifiable": 2082,
+      "reference_classes": {
+        "N": 2082,
+        "S": 2,
+        "V": 0,
+        "F": 0
+      }
+    },
+    {
+      "record": "105",
+      "group": "105",
+      "detected": 2767,
+      "reference": 2572,
+      "matched": 2568,
+      "classifiable": 2560,
+      "reference_classes": {
+        "N": 2526,
+        "S": 0,
+        "V": 41,
+        "F": 0
+      }
+    },
+    {
+      "record": "106",
+      "group": "106",
+      "detected": 2662,
+      "reference": 2027,
+      "matched": 2027,
+      "classifiable": 2025,
+      "reference_classes": {
+        "N": 1507,
+        "S": 0,
+        "V": 520,
+        "F": 0
+      }
+    },
+    {
+      "record": "108",
+      "group": "108",
+      "detected": 2005,
+      "reference": 1763,
+      "matched": 1761,
+      "classifiable": 1757,
+      "reference_classes": {
+        "N": 1740,
+        "S": 4,
+        "V": 17,
+        "F": 2
+      }
+    },
+    {
+      "record": "109",
+      "group": "109",
+      "detected": 2533,
+      "reference": 2532,
+      "matched": 2532,
+      "classifiable": 2527,
+      "reference_classes": {
+        "N": 2492,
+        "S": 0,
+        "V": 38,
+        "F": 2
+      }
+    },
+    {
+      "record": "111",
+      "group": "111",
+      "detected": 3409,
+      "reference": 2124,
+      "matched": 2123,
+      "classifiable": 2120,
+      "reference_classes": {
+        "N": 2123,
+        "S": 0,
+        "V": 1,
+        "F": 0
+      }
+    },
+    {
+      "record": "112",
+      "group": "112",
+      "detected": 2618,
+      "reference": 2539,
+      "matched": 2539,
+      "classifiable": 2535,
+      "reference_classes": {
+        "N": 2537,
+        "S": 2,
+        "V": 0,
+        "F": 0
+      }
+    },
+    {
+      "record": "113",
+      "group": "113",
+      "detected": 3583,
+      "reference": 1795,
+      "matched": 1794,
+      "classifiable": 1792,
+      "reference_classes": {
+        "N": 1789,
+        "S": 6,
+        "V": 0,
+        "F": 0
+      }
+    },
+    {
+      "record": "114",
+      "group": "114",
+      "detected": 3410,
+      "reference": 1879,
+      "matched": 1879,
+      "classifiable": 1877,
+      "reference_classes": {
+        "N": 1820,
+        "S": 12,
+        "V": 43,
+        "F": 4
+      }
+    },
+    {
+      "record": "115",
+      "group": "115",
+      "detected": 1972,
+      "reference": 1953,
+      "matched": 1953,
+      "classifiable": 1949,
+      "reference_classes": {
+        "N": 1953,
+        "S": 0,
+        "V": 0,
+        "F": 0
+      }
+    },
+    {
+      "record": "116",
+      "group": "116",
+      "detected": 2944,
+      "reference": 2412,
+      "matched": 2394,
+      "classifiable": 2391,
+      "reference_classes": {
+        "N": 2302,
+        "S": 1,
+        "V": 109,
+        "F": 0
+      }
+    },
+    {
+      "record": "117",
+      "group": "117",
+      "detected": 3071,
+      "reference": 1535,
+      "matched": 1535,
+      "classifiable": 1532,
+      "reference_classes": {
+        "N": 1534,
+        "S": 1,
+        "V": 0,
+        "F": 0
+      }
+    },
+    {
+      "record": "118",
+      "group": "118",
+      "detected": 2329,
+      "reference": 2278,
+      "matched": 2278,
+      "classifiable": 2274,
+      "reference_classes": {
+        "N": 2166,
+        "S": 96,
+        "V": 16,
+        "F": 0
+      }
+    },
+    {
+      "record": "119",
+      "group": "119",
+      "detected": 2448,
+      "reference": 1987,
+      "matched": 1987,
+      "classifiable": 1985,
+      "reference_classes": {
+        "N": 1543,
+        "S": 0,
+        "V": 444,
+        "F": 0
+      }
+    },
+    {
+      "record": "121",
+      "group": "121",
+      "detected": 2180,
+      "reference": 1863,
+      "matched": 1862,
+      "classifiable": 1858,
+      "reference_classes": {
+        "N": 1861,
+        "S": 1,
+        "V": 1,
+        "F": 0
+      }
+    },
+    {
+      "record": "122",
+      "group": "122",
+      "detected": 2477,
+      "reference": 2476,
+      "matched": 2476,
+      "classifiable": 2472,
+      "reference_classes": {
+        "N": 2476,
+        "S": 0,
+        "V": 0,
+        "F": 0
+      }
+    },
+    {
+      "record": "123",
+      "group": "123",
+      "detected": 2969,
+      "reference": 1518,
+      "matched": 1518,
+      "classifiable": 1516,
+      "reference_classes": {
+        "N": 1515,
+        "S": 0,
+        "V": 3,
+        "F": 0
+      }
+    },
+    {
+      "record": "124",
+      "group": "124",
+      "detected": 2349,
+      "reference": 1619,
+      "matched": 1617,
+      "classifiable": 1614,
+      "reference_classes": {
+        "N": 1536,
+        "S": 31,
+        "V": 47,
+        "F": 5
+      }
+    },
+    {
+      "record": "200",
+      "group": "200",
+      "detected": 2939,
+      "reference": 2601,
+      "matched": 2601,
+      "classifiable": 2597,
+      "reference_classes": {
+        "N": 1743,
+        "S": 30,
+        "V": 826,
+        "F": 2
+      }
+    },
+    {
+      "record": "201",
+      "group": "201_202",
+      "detected": 2596,
+      "reference": 1963,
+      "matched": 1963,
+      "classifiable": 1961,
+      "reference_classes": {
+        "N": 1635,
+        "S": 128,
+        "V": 198,
+        "F": 2
+      }
+    },
+    {
+      "record": "202",
+      "group": "201_202",
+      "detected": 3064,
+      "reference": 2136,
+      "matched": 2136,
+      "classifiable": 2133,
+      "reference_classes": {
+        "N": 2061,
+        "S": 55,
+        "V": 19,
+        "F": 1
+      }
+    },
+    {
+      "record": "203",
+      "group": "203",
+      "detected": 3180,
+      "reference": 2980,
+      "matched": 2969,
+      "classifiable": 2964,
+      "reference_classes": {
+        "N": 2529,
+        "S": 2,
+        "V": 444,
+        "F": 1
+      }
+    },
+    {
+      "record": "205",
+      "group": "205",
+      "detected": 2688,
+      "reference": 2656,
+      "matched": 2656,
+      "classifiable": 2653,
+      "reference_classes": {
+        "N": 2571,
+        "S": 3,
+        "V": 71,
+        "F": 11
+      }
+    },
+    {
+      "record": "207",
+      "group": "207",
+      "detected": 2566,
+      "reference": 1860,
+      "matched": 1856,
+      "classifiable": 1852,
+      "reference_classes": {
+        "N": 1543,
+        "S": 107,
+        "V": 210,
+        "F": 0
+      }
+    },
+    {
+      "record": "208",
+      "group": "208",
+      "detected": 2984,
+      "reference": 2955,
+      "matched": 2943,
+      "classifiable": 2936,
+      "reference_classes": {
+        "N": 1586,
+        "S": 2,
+        "V": 992,
+        "F": 373
+      }
+    },
+    {
+      "record": "209",
+      "group": "209",
+      "detected": 3199,
+      "reference": 3005,
+      "matched": 3005,
+      "classifiable": 3001,
+      "reference_classes": {
+        "N": 2621,
+        "S": 383,
+        "V": 1,
+        "F": 0
+      }
+    },
+    {
+      "record": "210",
+      "group": "210",
+      "detected": 2748,
+      "reference": 2650,
+      "matched": 2650,
+      "classifiable": 2645,
+      "reference_classes": {
+        "N": 2423,
+        "S": 22,
+        "V": 195,
+        "F": 10
+      }
+    },
+    {
+      "record": "212",
+      "group": "212",
+      "detected": 2759,
+      "reference": 2748,
+      "matched": 2748,
+      "classifiable": 2744,
+      "reference_classes": {
+        "N": 2748,
+        "S": 0,
+        "V": 0,
+        "F": 0
+      }
+    },
+    {
+      "record": "213",
+      "group": "213",
+      "detected": 3251,
+      "reference": 3251,
+      "matched": 3220,
+      "classifiable": 3215,
+      "reference_classes": {
+        "N": 2641,
+        "S": 28,
+        "V": 220,
+        "F": 362
+      }
+    },
+    {
+      "record": "214",
+      "group": "214",
+      "detected": 2539,
+      "reference": 2262,
+      "matched": 2262,
+      "classifiable": 2255,
+      "reference_classes": {
+        "N": 2003,
+        "S": 0,
+        "V": 256,
+        "F": 1
+      }
+    },
+    {
+      "record": "215",
+      "group": "215",
+      "detected": 3364,
+      "reference": 3363,
+      "matched": 3363,
+      "classifiable": 3358,
+      "reference_classes": {
+        "N": 3195,
+        "S": 3,
+        "V": 164,
+        "F": 1
+      }
+    },
+    {
+      "record": "219",
+      "group": "219",
+      "detected": 3470,
+      "reference": 2154,
+      "matched": 2154,
+      "classifiable": 2152,
+      "reference_classes": {
+        "N": 2082,
+        "S": 7,
+        "V": 64,
+        "F": 1
+      }
+    },
+    {
+      "record": "220",
+      "group": "220",
+      "detected": 2182,
+      "reference": 2048,
+      "matched": 2048,
+      "classifiable": 2043,
+      "reference_classes": {
+        "N": 1954,
+        "S": 94,
+        "V": 0,
+        "F": 0
+      }
+    },
+    {
+      "record": "221",
+      "group": "221",
+      "detected": 2551,
+      "reference": 2427,
+      "matched": 2427,
+      "classifiable": 2424,
+      "reference_classes": {
+        "N": 2031,
+        "S": 0,
+        "V": 396,
+        "F": 0
+      }
+    },
+    {
+      "record": "222",
+      "group": "222",
+      "detected": 2881,
+      "reference": 2483,
+      "matched": 2483,
+      "classifiable": 2479,
+      "reference_classes": {
+        "N": 2274,
+        "S": 209,
+        "V": 0,
+        "F": 0
+      }
+    },
+    {
+      "record": "223",
+      "group": "223",
+      "detected": 2611,
+      "reference": 2605,
+      "matched": 2605,
+      "classifiable": 2602,
+      "reference_classes": {
+        "N": 2045,
+        "S": 73,
+        "V": 473,
+        "F": 14
+      }
+    },
+    {
+      "record": "228",
+      "group": "228",
+      "detected": 2567,
+      "reference": 2053,
+      "matched": 2050,
+      "classifiable": 2046,
+      "reference_classes": {
+        "N": 1688,
+        "S": 3,
+        "V": 362,
+        "F": 0
+      }
+    },
+    {
+      "record": "230",
+      "group": "230",
+      "detected": 2473,
+      "reference": 2256,
+      "matched": 2256,
+      "classifiable": 2252,
+      "reference_classes": {
+        "N": 2255,
+        "S": 0,
+        "V": 1,
+        "F": 0
+      }
+    },
+    {
+      "record": "231",
+      "group": "231",
+      "detected": 2319,
+      "reference": 1571,
+      "matched": 1571,
+      "classifiable": 1568,
+      "reference_classes": {
+        "N": 1568,
+        "S": 1,
+        "V": 2,
+        "F": 0
+      }
+    },
+    {
+      "record": "232",
+      "group": "232",
+      "detected": 3454,
+      "reference": 1780,
+      "matched": 1780,
+      "classifiable": 1778,
+      "reference_classes": {
+        "N": 398,
+        "S": 1382,
+        "V": 0,
+        "F": 0
+      }
+    },
+    {
+      "record": "233",
+      "group": "233",
+      "detected": 3080,
+      "reference": 3079,
+      "matched": 3079,
+      "classifiable": 3074,
+      "reference_classes": {
+        "N": 2230,
+        "S": 7,
+        "V": 831,
+        "F": 11
+      }
+    },
+    {
+      "record": "234",
+      "group": "234",
+      "detected": 2753,
+      "reference": 2753,
+      "matched": 2753,
+      "classifiable": 2749,
+      "reference_classes": {
+        "N": 2700,
+        "S": 50,
+        "V": 3,
+        "F": 0
+      }
+    }
+  ],
+  "limitations": "Reused test patients; exploratory only. Batch peak detection and post-peak window require latency; not live validated. Classification metrics conditional on matched usable beats. Unmatched detections not classified in this evaluation. No independent dataset or clinical validation."
+}

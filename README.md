@@ -1,636 +1,251 @@
+# WELLSPAN 5.3
 
+### Intelligent Multi-Sensor Health Monitoring and Patient Safety Alert System
 
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange)
+![Version](https://img.shields.io/badge/Version-5.3-green)
+![Tests](https://img.shields.io/badge/Local%20Tests-7%20Passed-green)
 
+## Project Overview
 
-<h1 align="center">🩺 WellSpan</h1>
+WellSpan is an intelligent software-based healthcare monitoring and patient safety research platform designed to integrate physiological monitoring, mobility analysis, ECG intelligence, pressure distribution analytics and automated safety alerts.
 
+The system combines machine learning, recorded healthcare datasets, simulated sensor inputs and an interactive clinical dashboard to demonstrate assistive healthcare monitoring.
 
+Developed as a B.Tech final-year major project.
 
-<h3 align="center">Intelligent Multi-Sensor Health Monitoring and Patient Safety Alert System</h3>
+## Live Application
 
+- [WellSpan 5.3 Deployment](https://wellspan-5-3-final.onrender.com)
+- [GitHub Repository](https://github.com/DivyaSree-Mallu/-WellSpan-Health-Monitoring-System)
 
+Deployment verification is pending. The full recorded-data research laboratory currently operates locally.
 
-<p align="center">
+## Key Features
 
-&#x20; <img src="https://img.shields.io/badge/Python-3.11%2B-blue?logo=python" alt="Python">
+- Clinical command centre
+- Patient registration and management
+- Heart rate, SpO₂ and temperature monitoring
+- Intelligent vital-sign anomaly detection
+- ECG waveform visualization
+- Experimental cardiac beat classification
+- Mobility and activity recognition
+- Pressure distribution monitoring
+- Platform occupancy and electrical telemetry
+- Patient safety alerts and resolution
+- Historical clinical analytics
+- PDF patient reports
+- Synthetic sensor simulation
+- AI Research Laboratory
+- Model evaluation and explainability
+- Recorded dataset playback
+- Research results export
 
-&#x20; <img src="https://img.shields.io/badge/Machine-Learning-orange" alt="Machine Learning">
+## Technology Stack
 
-&#x20; <img src="https://img.shields.io/badge/Database-SQLite-blue?logo=sqlite" alt="SQLite">
-
-&#x20; <img src="https://img.shields.io/badge/JavaScript-Frontend-yellow?logo=javascript" alt="JavaScript">
-
-&#x20; <img src="https://img.shields.io/badge/Status-Research_Prototype-green" alt="Status">
-
-</p>
-
-
-
-<p align="center">
-
-&#x20; <strong>An intelligent assistive healthcare research platform powered by Machine Learning.</strong>
-
-</p>
-
-
-
----
-
-
-
-## 📌 Project Overview
-
-
-
-WellSpan is an intelligent multi-sensor health monitoring and patient safety alert system designed to analyze vital signs, mobility patterns and patient safety parameters.
-
-
-
-The system integrates Machine Learning algorithms, interactive dashboards, ECG waveform visualization and patient-specific data management into a unified healthcare research platform.
-
-
-
-This project is developed as an academic research prototype using fictional patient data and simulated sensor inputs.
-
-
-
-## 🎯 Project Objectives
-
-
-
-- Monitor patient vital signs.
-
-- Detect abnormal health patterns using Machine Learning.
-
-- Classify mobility and activity patterns.
-
-- Identify potential patient safety concerns.
-
-- Visualize ECG waveforms.
-
-- Maintain patient-specific monitoring history.
-
-- Provide understandable health status guidance.
-
-
-
-## ✨ Key Features
-
-
-
-| Feature | Description |
-
+| Component | Technology |
 |---|---|
-
-| Vital Signs Monitoring | Heart rate, SpO2 and temperature analysis |
-
-| Anomaly Detection | Isolation Forest-based abnormal pattern detection |
-
-| Mobility Classification | Random Forest-based activity classification |
-
-| Patient Management | Patient-specific records and monitoring history |
-
-| ECG Visualization | MIT-BIH research waveform visualization |
-
-| Safety Monitoring | Prototype pressure and electrical safety alerts |
-
-| CSV Analysis | Batch processing of mobility sensor data |
-
-| Interactive Dashboard | Responsive interface and performance charts |
-
-
-
-## 🛠️ Technology Stack
-
-
-
-| Category | Technologies |
-
-|---|---|
-
 | Frontend | HTML5, CSS3, JavaScript |
-
-| Backend | Python Standard Library HTTP Server |
-
-| Machine Learning | Scikit-learn |
-
-| Algorithms | Isolation Forest, Random Forest |
-
+| Backend | Python HTTP Server |
 | Database | SQLite |
-
+| Machine Learning | Scikit-learn |
 | Data Processing | NumPy, Pandas |
-
-| Visualization | Matplotlib |
-
+| Signal Processing | SciPy, WFDB |
+| Visualization | Matplotlib, SVG |
+| Report Generation | ReportLab |
 | Model Storage | Joblib |
-
-| ECG Processing | WFDB |
-
 | Version Control | Git and GitHub |
+| Deployment | Render |
 
-
-
-## 🏗️ System Architecture
-
-
+## System Architecture
 
 ```mermaid
-
 flowchart TD
-
-&#x20;   A[Simulated Sensor Inputs] --> B[WellSpan Dashboard]
-
-&#x20;   B --> C[Python HTTP API]
-
-&#x20;   C --> D[Data Processing]
-
-&#x20;   D --> E[Isolation Forest]
-
-&#x20;   D --> F[Random Forest]
-
-&#x20;   D --> G[Safety Rules]
-
-&#x20;   D --> H[ECG Waveform Processing]
-
-&#x20;   E --> I[Analysis Results]
-
-&#x20;   F --> I
-
-&#x20;   G --> I
-
-&#x20;   H --> I
-
-&#x20;   I --> J[SQLite Database]
-
-&#x20;   I --> K[Patient Monitoring Dashboard]
-
+    A[Simulated Sensors] --> D[Python Backend]
+    B[Recorded Research Datasets] --> E[Data Preprocessing]
+    C[Manual Inputs] --> D
+    E --> F[Machine Learning Models]
+    D --> F
+    F --> G[Prediction and Analysis]
+    G --> H[Safety Rules]
+    G --> I[Research Laboratory]
+    H --> J[SQLite Database]
+    J --> K[Clinical Dashboard]
+    I --> K
+    K --> L[Reports and Visualization]
 ```
 
+## Machine Learning Models
 
+| Module | Algorithm |
+|---|---|
+| Demonstration vital monitoring | Isolation Forest |
+| Demonstration mobility monitoring | Random Forest |
+| Recorded vital analysis | Isolation Forest |
+| Recorded activity recognition | Linear SVM |
+| Offline ECG classification | Histogram Gradient Boosting |
+| Automatic ECG beat classification | Hierarchical Gradient Boosting |
 
-## 🤖 Machine Learning Models
+## Real-World Research Datasets
 
+| Dataset | Research purpose |
+|---|---|
+| BIDMC PPG and Respiration Dataset | Physiological anomaly analysis |
+| UCI Human Activity Recognition | Human movement classification |
+| MIT-BIH Arrhythmia Database | ECG beat classification |
 
+### Dataset Sources
 
-### 1. Isolation Forest
+- [BIDMC Dataset](https://physionet.org/content/bidmc/1.0.0/)
+- [UCI Human Activity Recognition](https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones)
+- [MIT-BIH Arrhythmia Database](https://physionet.org/content/mitdb/1.0.0/)
 
+Dataset ownership remains with the respective providers. Users must comply with the applicable licenses and attribution requirements.
 
+## Research Model Evaluation
 
-Used to identify unusual patterns in patient vital signs.
+| Model | Accuracy | Macro F1 |
+|---|---:|---:|
+| UCI HAR Linear SVM | 95.49% | 95.53% |
+| MIT-BIH baseline classifier | 84.16% | 32.14% |
+| Optimized offline ECG classifier | 85.32% | 51.21% |
+| Automatic ECG beat classifier | 73.66% | 41.00% |
 
+The ECG results represent different experimental inference pipelines and are not directly comparable. Repeated ECG experiments used the same retrospective test partition and require independent external validation.
 
+The BIDMC anomaly detector was evaluated using statistical anomaly rates rather than clinical accuracy because adjudicated anomaly labels were unavailable.
 
-Input parameters:
-
-
-
-- Heart Rate
-
-- Blood Oxygen Saturation (SpO2)
-
-- Body Temperature
-
-
-
-### 2. Random Forest Classifier
-
-
-
-Used to classify patient mobility patterns based on accelerometer and gyroscope features.
-
-
-
-The original synthetic-data evaluation reported a mobility classification accuracy of **98.44%**. This is not a measure of clinical accuracy.
-
-
-
-
-
-<h2>📸 Application Screenshots</h2>
-
-
-
-<h3>1. Main Dashboard</h3>
-
-<img src="screenshots/dashboard.png" width="100%">
-
-
-
-<h3>2. Vital Signs Prediction</h3>
-
-<img src="screenshots/vital-signs.png" width="100%">
-
-
-
-<h3>3. Mobility Prediction</h3>
-
-<img src="screenshots/mobility.png" width="100%">
-
-
-
-<h3>4. Model Performance</h3>
-
-<img src="screenshots/model-performance.png" width="100%">
-
-
-
-<h3>5. Decision Analysis</h3>
-
-<img src="screenshots/decision-analysis.png" width="100%">
-
-
-
-<h3>6. Patient Management</h3>
-
-<img src="screenshots/patient-management.png" width="100%">
-
-
-
-<h3>7. ECG Waveform Visualization</h3>
-
-<img src="screenshots/ecg-waveform.png" width="100%">
-
-
-
-<h3>8. Platform Monitoring</h3>
-
-<img src="screenshots/platform-monitoring.png" width="100%">
-
-
-
-<h3>9. Patient History</h3>
-
-<img src="screenshots/patient-history.png" width="100%">
-
-
-
-<hr>
-
-
-
-## 📊 Model Performance
-
-
-
-### Confusion Matrix
-
-
-
-![Confusion Matrix](frontend/charts/matrix.png)
-
-
-
-### ROC Curve
-
-
-
-![ROC Curve](frontend/charts/roc.png)
-
-
-
-### Precision-Recall Curve
-
-
-
-![Precision Recall](frontend/charts/pr.png)
-
-
-
-### Feature Importance
-
-
-
-![Feature Importance](frontend/charts/importance.png)
-
-
-
-### Decision Interpretation
-
-
-
-![Decision Interpretation](frontend/charts/decision.png)
-
-
-
-### Vital Signs Analysis
-
-
-
-![Vital Signs Analysis](frontend/charts/vital.png)
-
-
-
-## 📂 Project Structure
-
-
+## Project Structure
 
 ```text
-
 WellSpan/
-
 ├── backend/
-
 │   ├── server.py
-
+│   ├── database.py
+│   ├── demo_session.py
+│   ├── ecg.py
+│   ├── migrations.py
+│   ├── reports.py
+│   ├── research.py
+│   ├── research_cardiac.py
+│   ├── simulation.py
 │   └── schema.sql
-
 ├── frontend/
-
 │   ├── index.html
-
 │   └── charts/
-
 ├── datasets/
-
 ├── ml/
-
 │   ├── saved_model/
-
-│   ├── train_models.py
-
-│   ├── train_vitals_model.py
-
-│   ├── train_mobility_model.py
-
-│   ├── build_charts.py
-
-│   └── inspect_ecg.py
-
-├── legacy/
-
+│   ├── prepare_splits.py
+│   ├── train_partitioned.py
+│   └── train_ecg.py
+├── research_assets/
+│   ├── models/
+│   └── reports/
 ├── tests/
-
-├── .env.example
-
-├── .gitignore
-
 ├── requirements.txt
-
-├── setup.bat
-
-├── run.bat
-
-├── TEST_REPORT.txt
-
+├── .gitignore
 └── README.md
-
 ```
 
+## Installation and Local Execution
 
-
-## 🚀 Installation and Setup
-
-
-
-### Prerequisites
-
-
-
-- Python 3.11 - 3.13
-
-- Git
-
-- Web Browser
-
-
-
-### Step 1: Clone the Repository
-
-
+### Clone the repository
 
 ```bash
-
-git clone https://github.com/DivyaSree-Mallu/-WellSpan-Health-Monitoring-System.git
-
+git clone -b wellspan-5.3-final https://github.com/DivyaSree-Mallu/-WellSpan-Health-Monitoring-System.git
 cd -WellSpan-Health-Monitoring-System
-
 ```
 
-
-
-### Step 2: Create a Virtual Environment
-
-
+### Install dependencies
 
 ```bash
-
-python -m venv venv
-
+python -m pip install -r requirements.txt
 ```
 
-
-
-### Step 3: Activate the Environment (Windows)
-
-
+### Start the application on Windows
 
 ```cmd
-
-venv\\Scripts\\activate
-
-```
-
-
-
-### Step 4: Install Dependencies
-
-
-
-```bash
-
-python -m pip install -r requirements.txt
-
-```
-
-
-
-### Step 5: Run the Application
-
-
-
-```bash
-
+set PUBLIC_DEMO=0
+set HOST=127.0.0.1
+set PORT=8001
 python -m backend.server
-
 ```
 
+Open http://127.0.0.1:8001 in your browser.
 
+### Configure research datasets
 
-### Step 6: Open the Dashboard
+Download and extract the three research datasets from their official sources.
 
+Set `WELLSPAN_DATA_DIR` to the directory containing the extracted datasets.
 
+The trained research models and evaluation reports are included in the release branch. Full raw research datasets are not bundled.
 
-Open the following URL in your browser:
-
-
-
-http://127.0.0.1:8000
-
-
-
-Alternatively, Windows users can execute `setup.bat` followed by `run.bat`.
-
-
-
-## 🫀 ECG Dataset
-
-
-
-The ECG visualization module uses the MIT-BIH Arrhythmia Database.
-
-
-
-Dataset source:
-
-
-
-https://physionet.org/content/mitdb/1.0.0/
-
-
-
-Download and extract the dataset into the project directory using the folder name:
-
-
-
-`mit-bih-arrhythmia-database-1.0.0`
-
-
-
-The dataset is excluded from GitHub to reduce repository size.
-
-
-
-The ECG module supports waveform visualization. A trained ECG classifier is not currently included.
-
-
-
-## 🔗 API Endpoints
-
-
-
-| Method | Endpoint | Purpose |
-
-|---|---|---|
-
-| GET | /api/patients | Retrieve patients |
-
-| POST | /api/patients | Create patient |
-
-| GET | /api/history?patient_id=ID | Patient history |
-
-| POST | /api/analyze/vitals | Analyze vital signs |
-
-| POST | /api/analyze/mobility | Classify mobility |
-
-| POST | /api/analyze/platform | Platform safety analysis |
-
-| POST | /api/ack | Acknowledge alerts |
-
-| POST | /api/csv | Batch CSV analysis |
-
-| GET | /api/ecg?record=100 | Load ECG waveform |
-
-
-
-## 🧪 Testing
-
-
-
-Run the automated tests using:
-
-
+## Testing
 
 ```bash
-
 python -m unittest discover -s tests -v
-
 ```
 
+Verified local results:
 
+- Backend unit tests: 7 passed
+- Backend unit test errors: 0
+- Research endpoint smoke checks: 4 passed
 
-Refer to `TEST_REPORT.txt` for previously recorded test results and limitations.
+## Render Deployment
 
+Build command:
 
+```bash
+pip install -r requirements.txt
+```
 
-## 👥 Project Team
+Start command:
 
+```bash
+python -m backend.server
+```
 
+Environment variables:
 
-This project is developed collaboratively by a four-member academic project team.
+| Variable | Value |
+|---|---|
+| HOST | 0.0.0.0 |
+| PUBLIC_DEMO | 1 |
+| PYTHON_VERSION | 3.12.10 |
 
+The Python version above is the existing Render configuration. Compatibility with the updated release requires deployment testing.
 
+Public demo mode uses isolated temporary session databases. Recorded-data research endpoints remain restricted to local execution.
 
-Team member details and individual GitHub profiles will be added after contributor setup.
+## Security and Privacy
 
+- Isolated public demonstration sessions
+- Secure session cookies
+- Temporary session databases
+- Input validation
+- Environment-based configuration
+- Private database files excluded from Git
 
+Only fictional patient information should be entered into the demonstration platform.
 
-## 🔮 Future Enhancements
+## Research Limitations
 
+- No physical sensors are currently connected.
+- Simulated measurements are not real patient readings.
+- Statistical anomaly detection does not establish medical risk.
+- ECG predictions are experimental and confidence scores are uncalibrated.
+- Rare cardiac beat classification requires further improvement.
+- Smartphone activity recognition does not establish wheelchair or fall detection performance.
+- Independent clinical validation has not been performed.
 
+## Disclaimer
 
-- Real-time IoT sensor integration.
-
-- Secure authentication and role-based access.
-
-- Remote patient monitoring.
-
-- Mobile application integration.
-
-- ECG classification model development.
-
-- Secure cloud deployment.
-
-- Clinical evaluation and validation.
-
-
-
-## ⚠️ Disclaimer
-
-
-
-WellSpan is an academic research prototype intended for educational and demonstration purposes only.
-
-
-
-- Use fictional patient information only.
-
-- No connected medical hardware is currently supported.
-
-- The application is not clinically validated.
-
-- Predictions are not medical diagnoses.
-
-- Synthetic-data accuracy does not represent clinical performance.
-
-- The login-free application is intended for localhost use only.
-
-- Do not expose the current application publicly.
-
-
+WellSpan is an educational and academic research prototype. It is not a certified medical device and must not be used for clinical diagnosis, treatment decisions or emergency monitoring.
 
 ---
 
-
-
-
-
-### WellSpan
-
-
-
-**Intelligent Monitoring | Patient Safety | Assistive Healthcare**
-
-
-
-Developed for Academic Research and Innovation.
-
-
-
-⭐ Star this repository if you find the project useful.
-
-
-
-
-
-
-
+**WELLSPAN 5.3 — Intelligent Monitoring. Patient Safety. Research Innovation.**

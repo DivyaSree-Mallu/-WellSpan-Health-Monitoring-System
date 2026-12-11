@@ -1,0 +1,3 @@
+BIDMC PPG and Respiration Dataset v1.0.0 - PhysioNet - DOI 10.13026/C2208R
+https://physionet.org/content/bidmc/1.0.0/
+https://physionet.org/content/bidmc/view-license/1.0.0/

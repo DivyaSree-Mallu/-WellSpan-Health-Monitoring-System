@@ -1,0 +1,4 @@
+Reyes-Ortiz, Anguita, Ghio, Oneto and Parra (2013). Human Activity Recognition Using Smartphones. UCI Machine Learning Repository.
+https://doi.org/10.24432/C54S4K
+https://creativecommons.org/licenses/by/4.0/
+Unmodified test feature and label files selected for academic research playback.

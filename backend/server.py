@@ -52,7 +52,7 @@ def analyze(kind,d):
   c.execute('INSERT INTO analysis_results(patient_id,kind,result,recorded_at) VALUES(?,?,?,?)',(pid,kind,json.dumps(r),t)); return r
 def route(method,path,d):
  if path.startswith("/api/research/"):
-  if PUBLIC_DEMO or method!="GET": raise ValueError("Local research GET only")
+  if method!="GET": raise ValueError("Local research GET only")
   from backend.research import route as research_route
   return research_route(path,d)
  if path=='/api/simulate' and method=='POST':

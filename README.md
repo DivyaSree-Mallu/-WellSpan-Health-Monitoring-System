@@ -113,13 +113,16 @@ The following screenshots document earlier application workspaces. They may diff
 
 | Dashboard | Vital signs |
 |---|---|
-| ![Dashboard](screenshots/dashboard.png) | ![Vital signs](screenshots/vital%20signs.png) |
+| ![Dashboard](screenshots/dashboard.png) | ![Vital signs](screenshots/vital-signs.png) |
 | **ECG waveform** | **Mobility** |
 | ![ECG](screenshots/ecg-waveform.png) | ![Mobility](screenshots/mobility.png) |
 | **Patient management** | **Patient history** |
-| ![Patients](screenshots/patient-management.png) | ![History](screenshots/patient-history.png) |
+| ![Assistive Care](screenshots/assistive-care.png) | ![History](screenshots/patient-history.png) |
 | **Platform monitoring** | **Decision analysis** |
 | ![Platform](screenshots/platform-monitoring.png) | ![Decision](screenshots/decision-analysis.png) |
+
+| ![AI Research Laboratory](screenshots/research-laboratory.png) | ![Safety Centre](screenshots/safety-centre.png) |
+|---|---|
 
 ![Model performance](screenshots/model-performance.png)
 

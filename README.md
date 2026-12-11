@@ -1,4 +1,4 @@
-# WELLSPAN 5.3
+# Wellspan-Health-Monitoring
 
 ### Intelligent Multi-Sensor Health Monitoring and Patient Safety Alert System
 
@@ -17,7 +17,7 @@ Developed as a B.Tech final-year major project.
 
 ## Live Application
 
-- [WellSpan 5.3 Deployment](https://wellspan-5-3-final.onrender.com)
+- [Wellspan-Health-Monitoring Deployment](https://wellspan-5-3-final.onrender.com)
 - [GitHub Repository](https://github.com/DivyaSree-Mallu/-WellSpan-Health-Monitoring-System)
 
 Deployment verification is pending. The full recorded-data research laboratory currently operates locally.
@@ -154,7 +154,7 @@ WellSpan/
 ### Clone the repository
 
 ```bash
-git clone -b wellspan-5.3-final https://github.com/DivyaSree-Mallu/-WellSpan-Health-Monitoring-System.git
+git clone -b Wellspan-Health-Monitoring-final https://github.com/DivyaSree-Mallu/-WellSpan-Health-Monitoring-System.git
 cd -WellSpan-Health-Monitoring-System
 ```
 
@@ -248,4 +248,4 @@ WellSpan is an educational and academic research prototype. It is not a certifie
 
 ---
 
-**WELLSPAN 5.3 — Intelligent Monitoring. Patient Safety. Research Innovation.**
+**Wellspan-Health-Monitoring — Intelligent Monitoring. Patient Safety. Research Innovation.**

@@ -2,81 +2,80 @@
 
 ### Intelligent Multi-Sensor Health Monitoring and Patient Safety Alert System
 
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-orange)
-![Version](https://img.shields.io/badge/Version-5.3-green)
-![Tests](https://img.shields.io/badge/Local%20Tests-7%20Passed-green)
+![Python](https://img.shields.io/badge/Python-3.12-blue) ![ML](https://img.shields.io/badge/ML-Scikit--learn-orange) ![Tests](https://img.shields.io/badge/Local%20tests-9%20passed-brightgreen) ![Deployment](https://img.shields.io/badge/Deployment-Render-purple)
 
-## Project Overview
+**B.Tech Final-Year Major Project**
 
-WellSpan is an intelligent software-based healthcare monitoring and patient safety research platform designed to integrate physiological monitoring, mobility analysis, ECG intelligence, pressure distribution analytics and automated safety alerts.
+[Live demonstration](https://wellspan-5-3-final.onrender.com) | [Source repository](https://github.com/DivyaSree-Mallu/Wellspan-Health-Monitoring)
 
-The system combines machine learning, recorded healthcare datasets, simulated sensor inputs and an interactive clinical dashboard to demonstrate assistive healthcare monitoring.
+## Overview
 
-Developed as a B.Tech final-year major project.
+Wellspan is a software-based healthcare monitoring and patient safety research prototype combining simulated sensor inputs, recorded physiological datasets, machine learning, interactive dashboards and assistive care workflows. It demonstrates how multiple monitoring signals can support research into patient safety and caregiver assistance.
 
-## Live Application
+## Objectives
 
-- [Wellspan-Health-Monitoring Deployment](https://wellspan-5-3-final.onrender.com)
-- [GitHub Repository](https://github.com/DivyaSree-Mallu/-WellSpan-Health-Monitoring-System)
+- Integrate physiological, ECG, mobility, pressure and platform telemetry in a unified interface.
+- Demonstrate anomaly detection, activity recognition and experimental ECG classification.
+- Support patient history, safety alerts, reports and assistive requests.
+- Evaluate research models using documented datasets and experimental partitions.
 
-Deployment verification is pending. The full recorded-data research laboratory currently operates locally.
+## Application capabilities
 
-## Key Features
-
-- Clinical command centre
-- Patient registration and management
-- Heart rate, SpO₂ and temperature monitoring
-- Intelligent vital-sign anomaly detection
-- ECG waveform visualization
-- Experimental cardiac beat classification
-- Mobility and activity recognition
-- Pressure distribution monitoring
-- Platform occupancy and electrical telemetry
-- Patient safety alerts and resolution
-- Historical clinical analytics
-- PDF patient reports
-- Synthetic sensor simulation
-- AI Research Laboratory
-- Model evaluation and explainability
-- Recorded dataset playback
-- Research results export
-
-## Technology Stack
-
-| Component | Technology |
+| Workspace | Purpose |
 |---|---|
-| Frontend | HTML5, CSS3, JavaScript |
-| Backend | Python HTTP Server |
-| Database | SQLite |
-| Machine Learning | Scikit-learn |
-| Data Processing | NumPy, Pandas |
-| Signal Processing | SciPy, WFDB |
-| Visualization | Matplotlib, SVG |
-| Report Generation | ReportLab |
-| Model Storage | Joblib |
-| Version Control | Git and GitHub |
-| Deployment | Render |
+| Overview | Unified monitoring dashboard |
+| Patient management | Patient registration and management |
+| Vital signs | Heart rate, SpO2 and temperature analysis |
+| ECG | Recorded and synthetic waveform visualization |
+| Mobility | Activity and movement classification |
+| Platform monitoring | Pressure, occupancy and electrical telemetry |
+| Safety centre | Internal safety alerts and resolution |
+| Assistive care | Patient requests and caregiver workflow |
+| Patient history | Historical monitoring records |
+| Simulation studio | Simulated sensor inputs |
+| AI research laboratory | Recorded dataset analysis and playback |
+| Model performance | Experimental evaluation metrics |
+| Decision analysis | Model interpretation and visualizations |
+| Reports | PDF patient reports |
+| Information | Platform and research information |
+| Terms | Usage conditions and limitations |
 
-## System Architecture
+## Assistive Care Platform
+
+The assistive workspace demonstrates patient assistance requests, an internal SOS alert workflow and caregiver acknowledgement and resolution. Voice assistance and accessibility controls support interaction where browser capabilities permit. SOS events are internal demonstration alerts, not calls to emergency services. Voice functionality depends on browser and microphone permissions; public sessions are isolated and are not a production caregiver communication network.
+
+## System architecture
 
 ```mermaid
 flowchart TD
-    A[Simulated Sensors] --> D[Python Backend]
-    B[Recorded Research Datasets] --> E[Data Preprocessing]
-    C[Manual Inputs] --> D
-    E --> F[Machine Learning Models]
-    D --> F
-    F --> G[Prediction and Analysis]
-    G --> H[Safety Rules]
-    G --> I[Research Laboratory]
-    H --> J[SQLite Database]
-    J --> K[Clinical Dashboard]
-    I --> K
-    K --> L[Reports and Visualization]
+    A[Simulated sensors and manual inputs] --> B[Python backend]
+    C[Recorded research datasets] --> D[Research preprocessing]
+    D --> E[Research ML models]
+    B --> F[Demonstration ML models]
+    F --> G[Prediction and safety rules]
+    G --> H[(SQLite session database)]
+    I[Assistive requests and SOS] --> B
+    B --> H
+    E --> J[Research laboratory]
+    H --> K[Interactive dashboard]
+    J --> K
+    K --> L[Charts and PDF reports]
 ```
 
-## Machine Learning Models
+## Technology stack
+
+| Layer | Technology |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript, SVG |
+| Backend | Python HTTP server |
+| Database | SQLite |
+| Machine learning | Scikit-learn, Joblib |
+| Data and signal processing | NumPy, Pandas, SciPy, WFDB |
+| Visualization | Matplotlib, SVG |
+| Reports | ReportLab |
+| Version control and deployment | Git, GitHub, Render |
+
+## Machine learning models
 
 | Module | Algorithm |
 |---|---|
@@ -84,26 +83,20 @@ flowchart TD
 | Demonstration mobility monitoring | Random Forest |
 | Recorded vital analysis | Isolation Forest |
 | Recorded activity recognition | Linear SVM |
-| Offline ECG classification | Histogram Gradient Boosting |
+| Optimized offline ECG classification | Histogram Gradient Boosting |
 | Automatic ECG beat classification | Hierarchical Gradient Boosting |
 
-## Real-World Research Datasets
+## Research datasets
 
-| Dataset | Research purpose |
+| Dataset | Purpose |
 |---|---|
-| BIDMC PPG and Respiration Dataset | Physiological anomaly analysis |
-| UCI Human Activity Recognition | Human movement classification |
-| MIT-BIH Arrhythmia Database | ECG beat classification |
+| [BIDMC PPG and Respiration Dataset](https://physionet.org/content/bidmc/1.0.0/) | Physiological anomaly analysis |
+| [UCI Human Activity Recognition](https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones) | Activity classification |
+| [MIT-BIH Arrhythmia Database](https://physionet.org/content/mitdb/1.0.0/) | ECG beat classification |
 
-### Dataset Sources
+Selected recorded-data assets, trained research models and evaluation reports are bundled under `research_assets/`. Full original datasets are not bundled. See the attribution files in each dataset directory and comply with the original providers' licenses.
 
-- [BIDMC Dataset](https://physionet.org/content/bidmc/1.0.0/)
-- [UCI Human Activity Recognition](https://archive.ics.uci.edu/dataset/240/human+activity+recognition+using+smartphones)
-- [MIT-BIH Arrhythmia Database](https://physionet.org/content/mitdb/1.0.0/)
-
-Dataset ownership remains with the respective providers. Users must comply with the applicable licenses and attribution requirements.
-
-## Research Model Evaluation
+## Experimental model performance
 
 | Model | Accuracy | Macro F1 |
 |---|---:|---:|
@@ -112,59 +105,53 @@ Dataset ownership remains with the respective providers. Users must comply with 
 | Optimized offline ECG classifier | 85.32% | 51.21% |
 | Automatic ECG beat classifier | 73.66% | 41.00% |
 
-The ECG results represent different experimental inference pipelines and are not directly comparable. Repeated ECG experiments used the same retrospective test partition and require independent external validation.
+These are retrospective experimental results, not clinical performance claims. ECG pipelines differ and are not directly comparable; repeated experiments reused the same retrospective test partition. The BIDMC detector was evaluated using statistical anomaly rates, not clinical accuracy, because adjudicated labels were unavailable. See [evaluation reports](research_assets/reports/).
 
-The BIDMC anomaly detector was evaluated using statistical anomaly rates rather than clinical accuracy because adjudicated anomaly labels were unavailable.
+## Application gallery
 
-## Project Structure
+The following screenshots document earlier application workspaces. They may differ visually from the latest interface.
+
+| Dashboard | Vital signs |
+|---|---|
+| ![Dashboard](screenshots/dashboard.png) | ![Vital signs](screenshots/vital%20signs.png) |
+| **ECG waveform** | **Mobility** |
+| ![ECG](screenshots/ecg-waveform.png) | ![Mobility](screenshots/mobility.png) |
+| **Patient management** | **Patient history** |
+| ![Patients](screenshots/patient-management.png) | ![History](screenshots/patient-history.png) |
+| **Platform monitoring** | **Decision analysis** |
+| ![Platform](screenshots/platform-monitoring.png) | ![Decision](screenshots/decision-analysis.png) |
+
+![Model performance](screenshots/model-performance.png)
+
+## Project structure
 
 ```text
-WellSpan/
-├── backend/
-│   ├── server.py
-│   ├── database.py
-│   ├── demo_session.py
-│   ├── ecg.py
-│   ├── migrations.py
-│   ├── reports.py
-│   ├── research.py
-│   ├── research_cardiac.py
-│   ├── simulation.py
-│   └── schema.sql
-├── frontend/
-│   ├── index.html
-│   └── charts/
-├── datasets/
-├── ml/
-│   ├── saved_model/
-│   ├── prepare_splits.py
-│   ├── train_partitioned.py
-│   └── train_ecg.py
-├── research_assets/
-│   ├── models/
-│   └── reports/
-├── tests/
-├── requirements.txt
-├── .gitignore
-└── README.md
+Wellspan-Health-Monitoring/
+|-- backend/             # Server, database, research and assistive services
+|-- frontend/            # Dashboard and charts
+|-- datasets/            # Demonstration dataset partitions
+|-- ml/                  # Training scripts and demonstration models
+|-- research_assets/
+|   |-- datasets/        # Selected recorded-data assets and attribution
+|   |-- models/          # Trained research models
+|   `-- reports/         # Experimental evaluation reports
+|-- screenshots/         # Application screenshots
+|-- tests/               # Automated tests
+|-- requirements.txt
+`-- README.md
 ```
 
-## Installation and Local Execution
+## Installation and execution
 
-### Clone the repository
-
-```bash
-git clone -b Wellspan-Health-Monitoring-final https://github.com/DivyaSree-Mallu/-WellSpan-Health-Monitoring-System.git
-cd -WellSpan-Health-Monitoring-System
-```
-
-### Install dependencies
+Python 3.12 is the configured deployment version.
 
 ```bash
+git clone https://github.com/DivyaSree-Mallu/Wellspan-Health-Monitoring.git
+cd Wellspan-Health-Monitoring
 python -m pip install -r requirements.txt
 ```
 
-### Start the application on Windows
+Windows CMD (local mode):
 
 ```cmd
 set PUBLIC_DEMO=0
@@ -173,79 +160,44 @@ set PORT=8001
 python -m backend.server
 ```
 
-Open http://127.0.0.1:8001 in your browser.
+Open http://127.0.0.1:8001. For local recorded-data research, download the original datasets and configure `WELLSPAN_DATA_DIR` to their parent directory as required by the research loader. Public demo mode is designed to use the bundled research assets.
 
-### Configure research datasets
-
-Download and extract the three research datasets from their official sources.
-
-Set `WELLSPAN_DATA_DIR` to the directory containing the extracted datasets.
-
-The trained research models and evaluation reports are included in the release branch. Full raw research datasets are not bundled.
-
-## Testing
+## Automated testing
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
-Verified local results:
+Latest verified local result (commit `ad643c8`, 11 December 2026): **9 tests passed**, including assistive request lifecycle, SOS alerts, core workflow, recorded and synthetic ECG, migration preservation, simulation and dataset partition checks. These tests do not establish clinical validity or comprehensive browser coverage.
 
-- Backend unit tests: 7 passed
-- Backend unit test errors: 0
-- Research endpoint smoke checks: 4 passed
+## Render deployment
 
-## Render Deployment
-
-Build command:
-
-```bash
-pip install -r requirements.txt
-```
-
-Start command:
-
-```bash
-python -m backend.server
-```
-
-Environment variables:
-
-| Variable | Value |
+| Setting | Value |
 |---|---|
-| HOST | 0.0.0.0 |
-| PUBLIC_DEMO | 1 |
-| PYTHON_VERSION | 3.12.10 |
+| Build command | `pip install -r requirements.txt` |
+| Start command | `python -m backend.server` |
+| HOST | `0.0.0.0` |
+| PUBLIC_DEMO | `1` |
+| PYTHON_VERSION | `3.12.10` |
 
-The Python version above is the existing Render configuration. Compatibility with the updated release requires deployment testing.
+The deployment was reported completed by the project team. Public-mode research support is included; individual live endpoint checks and repository connectivity after renaming should be verified separately.
 
-Public demo mode uses isolated temporary session databases. Recorded-data research endpoints remain restricted to local execution.
+## Security and privacy
 
-## Security and Privacy
+Public demo mode uses isolated temporary session databases and session cookies. Input validation and environment-based configuration are included. Private database files are excluded from Git. Use fictional patient information only; this prototype is not a production health-record system.
 
-- Isolated public demonstration sessions
-- Secure session cookies
-- Temporary session databases
-- Input validation
-- Environment-based configuration
-- Private database files excluded from Git
+## Limitations and future work
 
-Only fictional patient information should be entered into the demonstration platform.
-
-## Research Limitations
-
-- No physical sensors are currently connected.
-- Simulated measurements are not real patient readings.
-- Statistical anomaly detection does not establish medical risk.
-- ECG predictions are experimental and confidence scores are uncalibrated.
-- Rare cardiac beat classification requires further improvement.
+- No physical sensors are currently connected; simulated measurements are not patient readings.
+- Statistical anomalies do not establish medical risk.
+- ECG confidence scores are uncalibrated and rare beat classification needs improvement.
 - Smartphone activity recognition does not establish wheelchair or fall detection performance.
 - Independent clinical validation has not been performed.
+- Future work includes hardware integration, independent evaluation, improved rare-class detection and authenticated caregiver communication.
 
 ## Disclaimer
 
-WellSpan is an educational and academic research prototype. It is not a certified medical device and must not be used for clinical diagnosis, treatment decisions or emergency monitoring.
+Wellspan is an educational and academic research prototype, not a certified medical device. It must not be used for clinical diagnosis, treatment decisions or emergency monitoring.
 
 ---
-
-**Wellspan-Health-Monitoring — Intelligent Monitoring. Patient Safety. Research Innovation.**
+**Wellspan-Health-Monitoring | Intelligent Monitoring. Patient Safety. Research Innovation.**

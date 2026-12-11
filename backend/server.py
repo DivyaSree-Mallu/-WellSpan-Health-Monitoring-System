@@ -51,6 +51,9 @@ def analyze(kind,d):
   else: raise ValueError('Unknown analysis')
   c.execute('INSERT INTO analysis_results(patient_id,kind,result,recorded_at) VALUES(?,?,?,?)',(pid,kind,json.dumps(r),t)); return r
 def route(method,path,d):
+ if path.startswith("/api/assistive"):
+  from backend.assistive import route as assistive_route
+  return assistive_route(method,path,d,connect,stamp)
  if path.startswith("/api/research/"):
   if method!="GET": raise ValueError("Local research GET only")
   from backend.research import route as research_route

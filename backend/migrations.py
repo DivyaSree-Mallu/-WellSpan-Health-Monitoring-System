@@ -3,7 +3,7 @@ import sqlite3
 from pathlib import Path
 
 SCHEMA = Path(__file__).with_name('schema.sql')
-LATEST = 3
+LATEST = 5
 
 def migrate(c):
     if c.execute('PRAGMA user_version').fetchone()[0] == LATEST:
@@ -29,6 +29,14 @@ def migrate(c):
             if not any(r[1] == "resolved_at" for r in c.execute("PRAGMA table_info(safety_alerts)")):
                 c.execute("ALTER TABLE safety_alerts ADD COLUMN resolved_at TEXT")
             c.execute("PRAGMA user_version=3")
+        if version < 4:
+            c.execute("CREATE TABLE IF NOT EXISTS assistance_requests(id INTEGER PRIMARY KEY, patient_id INTEGER NOT NULL REFERENCES patients(id), kind TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'PENDING', created_at TEXT NOT NULL, updated_at TEXT)")
+            c.execute("CREATE INDEX IF NOT EXISTS idx_assistance_patient ON assistance_requests(patient_id,id)")
+            c.execute("PRAGMA user_version=4")
+        if version < 5:
+            if not any(r[1] == "note" for r in c.execute("PRAGMA table_info(assistance_requests)")):
+                c.execute("ALTER TABLE assistance_requests ADD COLUMN note TEXT NOT NULL DEFAULT ''")
+            c.execute("PRAGMA user_version=5")
         c.commit()
     except BaseException:
         c.rollback(); raise

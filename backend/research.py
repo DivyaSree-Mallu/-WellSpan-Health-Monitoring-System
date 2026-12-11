@@ -4,7 +4,7 @@ import json, os
 from functools import lru_cache
 ROOT=Path.home()/'Downloads'
 LOCAL_DATA=Path(os.environ.get("WELLSPAN_DATA_DIR", str(ROOT/'WellSpan_Real_Datasets'))) 
-DATA=Path(__file__).resolve().parents[1]/"research_assets"/"datasets" if os.getenv("PUBLIC_DEMO")=="1" else LOCAL_DATA
+DATA=Path(__file__).resolve().parents[1]/"research_assets"/"datasets" if os.getenv("PUBLIC_DEMO")=="1" or not LOCAL_DATA.exists() else LOCAL_DATA
 @lru_cache(maxsize=8)
 def folder(prefix, report):
     matches=sorted(p for p in ROOT.glob(prefix+'*') if (p/report).is_file())
